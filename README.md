@@ -26,7 +26,6 @@ flowchart TD
     DemoSwitcher --> UIPrimitives
 ```
 
-
 **Live demo:** https://order-tracking-screen-gamma.vercel.app
 **Repository:** https://github.com/ALPHAMAN-0/Order_Tracking_Screen
 
