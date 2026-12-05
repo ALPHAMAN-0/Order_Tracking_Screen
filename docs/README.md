@@ -6,13 +6,13 @@ Last reviewed: 2026-12-05 (reconstructed from the code, see the Backfilled note 
 
 ## What is in this folder
 
-| Folder or file | What it holds |
-|----------------|---------------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections). Start here. |
-| [adr/](adr/README.md) | Architecture Decision Records: why the system is built the way it is. Index table and blank template included. |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement linked to its design, code and tests. |
-| [components/](components/) | Short per-component notes written before this folder existed. Kept as they are. Each note lists the path, role and collaborators of one component. |
-| [screenshots/](screenshots/) | PNG screenshots of the screen at 360 px and 430 px, used by the README. |
+| Folder or file                                                             | What it holds                                                                                                                                      |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [architecture/](architecture/README.md)                                    | arc42 architecture documentation, one file per section (12 sections). Start here.                                                                  |
+| [adr/](adr/README.md)                                                      | Architecture Decision Records: why the system is built the way it is. Index table and blank template included.                                     |
+| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement linked to its design, code and tests.                                                           |
+| [components/](components/)                                                 | Short per-component notes written before this folder existed. Kept as they are. Each note lists the path, role and collaborators of one component. |
+| [screenshots/](screenshots/)                                               | PNG screenshots of the screen at 360 px and 430 px, used by the README.                                                                            |
 
 ### Component notes (existing)
 

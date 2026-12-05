@@ -13,14 +13,14 @@ Not applicable: the code has no login and no user accounts. Orders are looked up
 
 ## Error handling
 
-| Case | Behaviour | Source |
-|------|-----------|--------|
-| Fetch failure in the demo | `OrderFetchError` is raised. The screen shows an inline error with Try again. | `src/features/order-tracking/data/order-repository.ts`, `src/features/order-tracking/ui/states/ErrorState.tsx`, `src/features/order-tracking/hooks/useRequest.ts` |
-| Render error | Error boundary for the order route | `src/app/orders/[id]/error.tsx` |
-| Root render error | Global error page | `src/app/global-error.tsx` |
-| Unknown order | Real 404 with a way back | `src/app/not-found.tsx`, `src/features/order-tracking/ui/states/NotFoundState.tsx` |
-| Storage blocked or full | Silent fallback to an in-memory copy for the page session | `src/lib/storage.ts` |
-| Try again focus | Focus moves to the status headline on success, or to the retry button on failure | `src/features/order-tracking/ui/TrackingScreen.tsx` |
+| Case                      | Behaviour                                                                        | Source                                                                                                                                                            |
+| ------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Fetch failure in the demo | `OrderFetchError` is raised. The screen shows an inline error with Try again.    | `src/features/order-tracking/data/order-repository.ts`, `src/features/order-tracking/ui/states/ErrorState.tsx`, `src/features/order-tracking/hooks/useRequest.ts` |
+| Render error              | Error boundary for the order route                                               | `src/app/orders/[id]/error.tsx`                                                                                                                                   |
+| Root render error         | Global error page                                                                | `src/app/global-error.tsx`                                                                                                                                        |
+| Unknown order             | Real 404 with a way back                                                         | `src/app/not-found.tsx`, `src/features/order-tracking/ui/states/NotFoundState.tsx`                                                                                |
+| Storage blocked or full   | Silent fallback to an in-memory copy for the page session                        | `src/lib/storage.ts`                                                                                                                                              |
+| Try again focus           | Focus moves to the status headline on success, or to the retry button on failure | `src/features/order-tracking/ui/TrackingScreen.tsx`                                                                                                               |
 
 ## Logging
 

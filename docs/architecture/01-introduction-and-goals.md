@@ -19,21 +19,21 @@ The Order Tracking Screen is a redesigned order tracking page for mobile. A cust
 
 ## Quality goals
 
-| Priority | Goal | Why (source) |
-|----------|------|--------------|
-| 1 | Status is clear at a glance | The brief says users found the old status hard to understand (`AI_PROMPT_HISTORY.md`). |
-| 2 | Time-relative content is correct and stable | Times are relative to "now" in Asia/Dhaka. Tests must be deterministic (`ARCHITECTURE.md`, rule R2). |
-| 3 | Accessible on mobile | WCAG 2.2 AA is checked with axe (`e2e/a11y.spec.ts`). |
-| 4 | Works at 360 to 430 px widths | Stated in the brief and the README. |
-| 5 | Data source can be swapped | Rule R5: a real API replaces one file (`ARCHITECTURE.md`). |
+| Priority | Goal                                        | Why (source)                                                                                         |
+| -------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 1        | Status is clear at a glance                 | The brief says users found the old status hard to understand (`AI_PROMPT_HISTORY.md`).               |
+| 2        | Time-relative content is correct and stable | Times are relative to "now" in Asia/Dhaka. Tests must be deterministic (`ARCHITECTURE.md`, rule R2). |
+| 3        | Accessible on mobile                        | WCAG 2.2 AA is checked with axe (`e2e/a11y.spec.ts`).                                                |
+| 4        | Works at 360 to 430 px widths               | Stated in the brief and the README.                                                                  |
+| 5        | Data source can be swapped                  | Rule R5: a real API replaces one file (`ARCHITECTURE.md`).                                           |
 
 ## Stakeholders
 
-| Role | Interest | Source |
-|------|----------|--------|
-| Customer | Knows the order state and next step, gets help | README |
-| Reviewer or evaluator | Uses the demo switcher to see each scenario | `src/features/demo/DemoSwitcher.tsx` (comment: "Evaluator-only") |
-| Repository maintainers | Change and extend the code, keep docs current | `CLAUDE.md`, `AGENTS.md` |
-| Future API team | Replaces the mock repository | `ARCHITECTURE.md` ("Real API") |
+| Role                   | Interest                                       | Source                                                           |
+| ---------------------- | ---------------------------------------------- | ---------------------------------------------------------------- |
+| Customer               | Knows the order state and next step, gets help | README                                                           |
+| Reviewer or evaluator  | Uses the demo switcher to see each scenario    | `src/features/demo/DemoSwitcher.tsx` (comment: "Evaluator-only") |
+| Repository maintainers | Change and extend the code, keep docs current  | `CLAUDE.md`, `AGENTS.md`                                         |
+| Future API team        | Replaces the mock repository                   | `ARCHITECTURE.md` ("Real API")                                   |
 
 No product owner or team names are stated in the repository, so none are listed here.

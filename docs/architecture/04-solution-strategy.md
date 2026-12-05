@@ -2,14 +2,14 @@
 
 The main strategy is to compute every customer-facing fact in one pure function and render it in a thin UI. Time and storage sit behind small seams, so tests can control them.
 
-| Choice | What it means in this repository | Decision record |
-|--------|----------------------------------|-----------------|
-| Record decisions as ADRs | Numbered ADRs in `docs/adr/` | [ADR-0001](../adr/0001-record-architecture-decisions.md) |
-| Next.js App Router with a time-free server shell | Routes are thin. Known orders are prerendered. Time-relative data is resolved on the client. | [ADR-0002](../adr/0002-use-next-app-router-with-time-free-server-shell.md) |
-| Pure view model | `deriveTrackingView` in `src/features/order-tracking/domain/derive-tracking-view.ts` is the only code that reads raw orders for the screen. | [ADR-0003](../adr/0003-derive-ui-from-pure-tracking-view-model.md) |
-| Data behind an interface | `OrderRepository` with a mock default, supplied through React context | [ADR-0004](../adr/0004-data-access-behind-order-repository-with-mock.md) |
-| Customer actions kept per order on the device | `OrderClientState` in localStorage, never written into the order | [ADR-0005](../adr/0005-keep-customer-state-per-order-on-device.md) |
-| No state or component library | `useSyncExternalStore`, native `<dialog>`, Tailwind CSS | [ADR-0006](../adr/0006-no-state-management-or-ui-library.md) |
+| Choice                                           | What it means in this repository                                                                                                            | Decision record                                                            |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Record decisions as ADRs                         | Numbered ADRs in `docs/adr/`                                                                                                                | [ADR-0001](../adr/0001-record-architecture-decisions.md)                   |
+| Next.js App Router with a time-free server shell | Routes are thin. Known orders are prerendered. Time-relative data is resolved on the client.                                                | [ADR-0002](../adr/0002-use-next-app-router-with-time-free-server-shell.md) |
+| Pure view model                                  | `deriveTrackingView` in `src/features/order-tracking/domain/derive-tracking-view.ts` is the only code that reads raw orders for the screen. | [ADR-0003](../adr/0003-derive-ui-from-pure-tracking-view-model.md)         |
+| Data behind an interface                         | `OrderRepository` with a mock default, supplied through React context                                                                       | [ADR-0004](../adr/0004-data-access-behind-order-repository-with-mock.md)   |
+| Customer actions kept per order on the device    | `OrderClientState` in localStorage, never written into the order                                                                            | [ADR-0005](../adr/0005-keep-customer-state-per-order-on-device.md)         |
+| No state or component library                    | `useSyncExternalStore`, native `<dialog>`, Tailwind CSS                                                                                     | [ADR-0006](../adr/0006-no-state-management-or-ui-library.md)               |
 
 ## How the strategy meets the quality goals
 
