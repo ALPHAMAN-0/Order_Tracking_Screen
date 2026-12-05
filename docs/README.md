@@ -1,45 +1,39 @@
-# Documentation index
+# Order Tracking Screen: documentation
 
-This folder holds the engineering documentation for the Order Tracking Screen. The product overview, run commands and live demo links are in the repository [README](../README.md). The short codemap is in [ARCHITECTURE.md](../ARCHITECTURE.md).
+The Order Tracking Screen is a mobile-width Next.js page that shows a customer the status of an order, its delivery estimate and the next actions. It has no backend: a mock repository stands in for the order API, and customer actions are kept on the device. The main technologies are Next.js 16, React 19, TypeScript and Tailwind CSS v4.
 
-Last reviewed: 2026-12-05 (reconstructed from the code, see the Backfilled note in each ADR).
+## The five pillars
 
-## What is in this folder
+| #   | Pillar       | What it answers                                              | Start here                                   |
+| --- | ------------ | ------------------------------------------------------------ | -------------------------------------------- |
+| 1   | Docs as Code | How these docs are written, reviewed and kept current        | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2   | arc42        | The whole architecture, in 12 standard sections              | [02-arc42](02-arc42/README.md)               |
+| 3   | C4 model     | Architecture diagrams: context, containers, components, code | [03-c4-model](03-c4-model/README.md)         |
+| 4   | ADR (MADR)   | Why each significant technical decision was made             | [04-adr](04-adr/README.md)                   |
+| 5   | RTM          | Requirement, design, code and test, and the gaps             | [05-rtm](05-rtm/README.md)                   |
 
-| Folder or file                                                             | What it holds                                                                                                                                      |
-| -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [architecture/](architecture/README.md)                                    | arc42 architecture documentation, one file per section (12 sections). Start here.                                                                  |
-| [adr/](adr/README.md)                                                      | Architecture Decision Records: why the system is built the way it is. Index table and blank template included.                                     |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement linked to its design, code and tests.                                                           |
-| [components/](components/)                                                 | Short per-component notes written before this folder existed. Kept as they are. Each note lists the path, role and collaborators of one component. |
-| [screenshots/](screenshots/)                                               | PNG screenshots of the screen at 360 px and 430 px, used by the README.                                                                            |
+## Where to start
 
-### Component notes (existing)
+| You are                  | Read                                                                                                                                                           |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| New to the project       | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md)                                                                              |
+| Reviewing or testing     | [Traceability matrix](05-rtm/README.md)                                                                                                                        |
+| Running or deploying it  | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md)                                                                                                     |
 
-These notes were already in the repository. They are linked here and not copied into the arc42 sections.
+## Other documentation
 
-- [AppRoutes](components/AppRoutes.md)
-- [OrdersScreen](components/OrdersScreen.md)
-- [TrackingScreen](components/TrackingScreen.md)
-- [DemoSwitcher](components/DemoSwitcher.md)
-- [TrackingHooks](components/TrackingHooks.md)
-- [SheetsAndFlows](components/SheetsAndFlows.md)
-- [UIPrimitives](components/UIPrimitives.md)
-- [OrderRepository](components/OrderRepository.md)
-- [MockFixtures](components/MockFixtures.md)
-- [ClientStateStore](components/ClientStateStore.md)
-- [TrackingDomain](components/TrackingDomain.md)
+These files were written by the project and are not part of the five pillars. They are kept as they are.
 
-Note: these files use Obsidian style `[[wiki links]]`. GitHub does not render those links, so they appear as plain text there.
+- [components/](components/): eleven short per-component notes, written before this folder existed. Each one lists the path, role and collaborators of one component. The notes use Obsidian-style `[[wiki links]]`, which GitHub does not render.
+- [screenshots/](screenshots/): PNG screenshots of the screen at 360 px and 430 px, used by the repository README.
+- [README.md](../README.md): the product overview, the situations the screen handles, and the commands to run it.
+- [ARCHITECTURE.md](../ARCHITECTURE.md): a short codemap, the rules R1 to R10, and where new code goes.
+- [AI_PROMPT_HISTORY.md](../AI_PROMPT_HISTORY.md): the original task brief and the history of the prompts used to build the project.
+- [CLAUDE.md](../CLAUDE.md) and [AGENTS.md](../AGENTS.md): notes for AI coding agents that work in the repository.
 
-## Docs as code
+## Status
 
-These rules apply to every change in this repository.
-
-1. **Docs live in the repository.** They sit next to the code they describe. They are plain Markdown.
-2. **Diagrams are Mermaid.** They are written inline in the Markdown, so GitHub renders them.
-3. **Same pull request.** A change to behaviour, structure, configuration or deployment updates the matching doc in the same pull request as the code.
-4. **New decisions get a new ADR.** Use [adr/template.md](adr/template.md) and the next free number. Never rewrite an accepted ADR. To change a decision, write a new ADR that supersedes it, and set the old one's status to `superseded by ADR-NNNN`.
-5. **Requirements are traced.** Every new requirement gets a row in the [traceability matrix](requirements/traceability-matrix.md), with its design, implementation and test paths.
-6. **Facts only.** Document what the code, configuration and README show. Mark inferences as `(inferred)`.
-7. **No secrets.** Name environment variables, but never write their values.
+| Generated  | Commit    | Scope                                                                      |
+| ---------- | --------- | -------------------------------------------------------------------------- |
+| 2026-12-06 | `83180fa` | Whole repository. Migrated from the 2026-12-05 layout to the five pillars. |
